@@ -46,13 +46,13 @@ text2 = (
     "\nB. Age       -->  Umur pengguna/sampel saat ini."
     "\n                  <30   = skor apnea + 0, skor insomnia + 0"
     "\n                  30-39 = skor apnea + 1, skor insomnia + 0"
-    "\n                  40-49 = skor apnea + 2, skor insomnia + 0"
-    "\n                  >=50  = skor apnea + 3, skor insomnia + 0"
+    "\n                  40-49 = skor apnea + 2, skor insomnia + 1"
+    "\n                  >=50  = skor apnea + 3, skor insomnia + 1"
     "\nC. Sleep     -->  Durasi tidur per malam pengguna/sampel."
     "\n   Duration       <6 jam    = skor apnea + 1, skor insomnia + 3"
     "\n                  6-6,9 jam = skor apnea + 1, skor insomnia + 2"
-    "\n                  7-8,9 jam = skor apnea + 1, skor insomnia + 2"
-    "\n                  >=9 jam   = skor apnea + 1, skor insomnia + 2"
+    "\n                  7-8,9 jam = skor apnea + 0, skor insomnia + 0"
+    "\n                  >=9 jam   = skor apnea + 1, skor insomnia + 0"
     "\nD. Sleep     -->  Tingkat kualitas tidur menurut pengguna/sampel."
     "\n   Quality        1-3  = skor apnea + 1, skor insomnia + 3"
     "\n                  4-5  = skor apnea + 1, skor insomnia + 2"
@@ -433,14 +433,15 @@ def Klasifikasi_status_user(total_skor_apnea,total_skor_insomnia):
 def menu_skrining(username):
     print("Silahkan masukkan data yang dibutuhkan dengan benar!")
     print("Catatan: 1. Ketik dengan lengkap untuk Jenis Kelamin dan Berat Badan.")
-    print("         2. Pada tekanan darah, angka kiri harus lebih besar dari angka kanan.")
-    gender =             input("jenis Kelamin (Male/Female)           : ").strip()
+    print("         2. Pada tekanan darah, format harus berupa (sistolik/diastolik) dengan ketentuan: ")
+    print("            (sistolik 70-250, diastolik 40-150, sistolik > diastolik).")
+    gender =             input("jenis Kelamin (Male/Female)           : ").strip().capitalize()
     age =            int(input("Umur Pengguna (tahun)                 : ").strip())
     sleep_duration = int(input("Durasi Tidur (1-24 jam)               : ").strip())
     sleep_quality =  int(input("Kualitas Tidur (1-10)                 : ").strip())
     activity_level = int(input("Tingkat Aktivitas (1-100)             : ").strip())
     stress_level =   int(input("Tingkat Stress (1-10)                 : ").strip())
-    bmi_category =       input("Berat Badan (Normal/Overweight/Obese) : ").strip()
+    bmi_category =       input("Berat Badan (Normal/Overweight/Obese) : ").strip().capitaliza()
     blood_pressure =     input("Tekanan Darah (Contoh: 115/86)        : ").strip()
     heart_rate =     int(input("Detak Jantung (20-220 bpm)            : ").strip())
     daily_steps =    int(input("Perkiraan Langkah Harian              : ").strip())
