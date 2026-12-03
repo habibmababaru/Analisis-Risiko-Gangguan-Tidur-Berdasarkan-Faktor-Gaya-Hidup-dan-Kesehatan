@@ -6,7 +6,7 @@ import json
 import hashlib
 from datetime import datetime
 
-file_csv = r"C:\Users\Admin\Downloads\Mini Project\Sleep_health_and_lifestyle_dataset.csv"
+file_csv = r"C:\Users\Admin\Downloads\Analisis-Risiko-Gangguan-Tidur-Berdasarkan-Faktor-Gaya-Hidup-dan-Kesehatan\Sleep_health_and_lifestyle_dataset.csv"
 kolom_wajib = [ 
     "gender", "age", "sleep_duration", "sleep_quality", 
     "activity_level", "stress_level", "bmi_category", 
@@ -437,11 +437,11 @@ def menu_skrining(username):
     print("            (sistolik 70-250, diastolik 40-150, sistolik > diastolik).")
     gender =             input("jenis Kelamin (Male/Female)           : ").strip().capitalize()
     age =            int(input("Umur Pengguna (tahun)                 : ").strip())
-    sleep_duration = int(input("Durasi Tidur (1-24 jam)               : ").strip())
+    sleep_duration = float(input("Durasi Tidur (1-24 jam)               : ").strip())
     sleep_quality =  int(input("Kualitas Tidur (1-10)                 : ").strip())
     activity_level = int(input("Tingkat Aktivitas (1-100)             : ").strip())
     stress_level =   int(input("Tingkat Stress (1-10)                 : ").strip())
-    bmi_category =       input("Berat Badan (Normal/Overweight/Obese) : ").strip().capitaliza()
+    bmi_category =       input("Berat Badan (Normal/Overweight/Obese) : ").strip().capitalize()
     blood_pressure =     input("Tekanan Darah (Contoh: 115/86)        : ").strip()
     heart_rate =     int(input("Detak Jantung (20-220 bpm)            : ").strip())
     daily_steps =    int(input("Perkiraan Langkah Harian              : ").strip())
@@ -452,7 +452,7 @@ def menu_skrining(username):
         print("         2. Pada tekanan darah, angka kiri harus lebih besar dari angka kanan.")
         gender =             input("jenis Kelamin (Male/Female)           : ").strip()
         age =            int(input("Umur Pengguna (tahun)                 : ").strip())
-        sleep_duration = int(input("Durasi Tidur (1-24 jam)               : ").strip())
+        sleep_duration = float(input("Durasi Tidur (1-24 jam)               : ").strip())
         sleep_quality =  int(input("Kualitas Tidur (1-10)                 : ").strip())
         activity_level = int(input("Tingkat Aktivitas (1-100)             : ").strip())
         stress_level =   int(input("Tingkat Stress (1-10)                 : ").strip())
@@ -516,7 +516,7 @@ def buat_rekomendasi(status_user,sleep_duration,activity_level,stress_level,bmi_
             print("Terapkan pola makan sehat! Hindari makanan yang mengandung banyak lemak dan gula, perbanyak makan sayur dan buah.")
         if daily_steps < 3000:
             print("Naikkan langkah harian secara bertahap, misalnya tambah 1.000 langkah tiap minggu.")
-    else:
+    if status_user == "Normal":
         print("Tidak ada yang perlu diperbaiki lagi! Semoga tidur Anda menjadi lebih baik kedepannya.")
     return "\nNote: Hasil ini hanya skrining awal berbasis skor, bukan diagnosis medis!"
 

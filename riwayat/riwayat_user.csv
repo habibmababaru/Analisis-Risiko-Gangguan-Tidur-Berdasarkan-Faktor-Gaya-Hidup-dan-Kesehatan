@@ -1,0 +1,3 @@
+tanggal,gender,age,sleep_duration,sleep_quality,activity_level,stress_level,bmi_category,blood_pressure,heart_rate,daily_steps,total_skor_apnea,total_skor_insomnia,status_user
+2026-12-03 11:38:59,Female,18,8.5,9,45,4,Normal,118/82,85,3000,2,3,Normal
+2026-12-03 11:42:35,Female,18,8.2,7,50,3,Normal,115/78,70,3000,2,3,Normal

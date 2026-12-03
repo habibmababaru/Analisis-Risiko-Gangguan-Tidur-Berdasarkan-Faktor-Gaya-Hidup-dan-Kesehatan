@@ -25,3 +25,6 @@ person_id;gender;age;sleep_duration;sleep_quality;activity_level;stress_level;bm
 24;Male;30;7.7;7;75;6;Normal;120/80;70;8000
 25;Male;30;7.8;7;75;6;Normal;120/80;70;8000
 26;Male;19;3;4;80;8;Normal;110/85;90;3000
+27;Male;20;8;8;75;6;Normal;110/80;80;6500
+28;Female;18;8.5;9;45;4;Normal;118/82;85;3000
+29;Female;18;8.2;7;50;3;Normal;115/78;70;3000
